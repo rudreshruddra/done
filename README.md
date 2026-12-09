@@ -1,4 +1,4 @@
 # done
 
-just an exmple
+just an example this is my first project
 
